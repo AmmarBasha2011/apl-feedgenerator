@@ -2,7 +2,7 @@
   "name": "feedgenerator",
   "package": "feedgenerator",
   "version": "1.0.0",
-  "title": "مكتبة feedgenerator — مكتبة feedgenerator للغة APL للغة APL",
+  "title": "مكتبة feedgenerator للغة APL",
   "description": "مكتبة feedgenerator للغة APL. كلمات عربية للغة APL تلف حزمة feedgenerator.",
   "entry": "feedgenerator_funcs.py",
   "license": "PSF-2.0",
